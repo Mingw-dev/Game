@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #E8F4F8;
+  --foreground: #1a1a1a;
+}
+
+.dark {
+  --background: #1a1a1a;
+  --foreground: #E8F4F8;
+}
+
+@theme inline {
+  --font-sans: 'Geist', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+}
+
+@layer base {
+  * {
+    @apply outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
